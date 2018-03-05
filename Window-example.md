@@ -45,11 +45,13 @@
                 {
                     app.DispatchEvents();
 
+                    //We have to update it every loop
                     GUIWindow.Update();
 
 
                     app.Clear(Color.White);
 
+                    //and we draw it ! (Don't call app.Draw(GUIWindow), it won't compile)
                     GUIWindow.Draw();
 
                     app.Display();
