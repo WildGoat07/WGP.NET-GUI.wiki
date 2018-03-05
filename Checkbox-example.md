@@ -84,6 +84,6 @@
                     checkbox.Title = "Checked !";
                 else
                     checkbox.Title = "Not checked !";
+            }
         }
-    }
     }
