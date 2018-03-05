@@ -1,3 +1,3 @@
 ### Welcome to the WGP.NET-GUI wiki!
 
-There are currently no wiki for this package, but it will be added soon.
+You can find some example to start with the module.
